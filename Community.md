@@ -1,0 +1,2 @@
+- Clojurians Slack
+- Road to Reality Discord
